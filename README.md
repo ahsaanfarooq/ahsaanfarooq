@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ahsaanfarooq.tech">🌐 ahsaanfarooq.tech</a>
+  <a href="https://ahsaanfarooq.tech">🌐 ahsaanfarooq.tech</a> &nbsp;|&nbsp;
+  <a href="mailto:ahsaanfarooqalam@gmail.com">📧 Email</a>
 </p>
 
 ---
@@ -27,10 +28,6 @@ I specialize in **production automation systems** - things that run 24/7 on real
 
 | Project | Description |
 |---|---|
-| [**browser-agent**](https://github.com/ahsaanfarooq/browser-agent) | MCP server that gives Claude a real, persistent, logged-in Chrome. 50+ tools, multi-profile, Cloudflare bypass, cross-session knowledge base. |
-| [**chatgpt-api**](https://github.com/ahsaanfarooq/chatgpt-api) | HTTP API wrapper for ChatGPT via Playwright - exact markdown responses, conversation threading, human-like pacing. |
-| [**qwen-bot**](https://github.com/ahsaanfarooq/qwen-bot) | Parallel worker pool for Qwen AI - text + image generation, SSE capture, self-healing retry. |
-| [**gemini-bot**](https://github.com/ahsaanfarooq/gemini-bot) | Gemini image generation API - shadow DOM aware, download-event capture, multi-turn conversations. |
 | [**indexation-api**](https://github.com/ahsaanfarooq/indexation-api) | GSC indexation check API - finds the URL-prefix property from the URL, no per-site config. |
 | [**vps-proxy**](https://github.com/ahsaanfarooq/vps-proxy) | Zero-dependency SOCKS5 + HTTP proxy server - traffic leaves from the machine it runs on. |
 | [**disk-watcher**](https://github.com/ahsaanfarooq/disk-watcher) | Disk growth watcher - 15-min snapshots, WhatsApp alerts on spikes, daily summary reports. |
